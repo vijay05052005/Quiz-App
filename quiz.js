@@ -93,7 +93,7 @@ function startTimer() {
   }, 1000);
 }
 
-// Next button click
+//--------- Next button click---------
 nextBtn.addEventListener('click', () => {
   clearInterval(timer);
   if (selectedAnswer === quizdata[currentQuestion].answer) {
